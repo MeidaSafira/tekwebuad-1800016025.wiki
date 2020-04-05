@@ -26,32 +26,32 @@
 ![9](https://user-images.githubusercontent.com/62318532/78465901-82ca1b00-7725-11ea-9c9d-bf6299bee53d.PNG)<br><br>
 
 9. Tampilannya seperti berikut ini:<br>
-<br><br>
+![hasil](https://user-images.githubusercontent.com/62318532/78466492-cd4e9600-772b-11ea-8c38-cdd5a9f7fd36.JPG)<br><br>
 
 11. Selanjutnya kita **upload project kita ke github**<br>
 
-**Langkah-langkah upload project ke github**<br>
-a. Pertama kita buka folder **tekweb1800016025** di  LocalDisck C kita, klik kanan lalu pilih **Git Bash Here**<br>
+* **Langkah-langkah upload project ke github**<br>
+* Pertama kita buka folder **tekweb1800016025** di  LocalDisck C kita, klik kanan lalu pilih **Git Bash Here**<br>
 ![Untitled](https://user-images.githubusercontent.com/62318532/78466052-2f58cc80-7727-11ea-8c04-1c0c34a6dedd.jpg)
 <br><br>
 
-b. Selanjutnya kita ketikkan perintah **git init**<br>
+* Selanjutnya kita ketikkan perintah **git init**<br>
 ![git init](https://user-images.githubusercontent.com/62318532/78466042-194b0c00-7727-11ea-9ca3-67b082436dcd.PNG)
 <br><br>
 
-c. lalu **git status**<br>
+* lalu **git status**<br>
 ![git status](https://user-images.githubusercontent.com/62318532/78466212-d4c07000-7728-11ea-9f35-f9175004a57e.jpg)<br><br>
 
-d. **git add .**perintah untuk menambahkan semua file dalam project ke staging area. staging area maksudnya kurang lebih yaitu repo local yang berada di komputer kita<br>
+* **git add** perintah untuk menambahkan semua file dalam project ke staging area. staging area maksudnya kurang lebih yaitu repo local yang berada di komputer kita<br>
 ![gitadd](https://user-images.githubusercontent.com/62318532/78466058-3e3f7f00-7727-11ea-9ccf-c626dbe68f4a.PNG)<br><br>
 
-e.  **git commit-m tekweb1800016025**. Bila anda baru pertama kali menggunakan software git, silahkan config user name anda, dengan mengetik **git config –global user.email meida1800016025@webmail.uad.ac.id**<br>
+*  **git commit-m tekweb1800016025**. Bila anda baru pertama kali menggunakan software git, silahkan config user name anda, dengan mengetik **git config –global user.email meida1800016025@webmail.uad.ac.id**<br>
 ![namaemail](https://user-images.githubusercontent.com/62318532/78466144-fcfb9f00-7727-11ea-9bd5-6327d6b1007f.PNG)<br><br>
 
-f. Lalu ketik **git push origin master**. Sampai disini, akan tampil jendela login keakun github, silahkan masukan username dan password anda.<br>
+*  Lalu ketik **git push origin master**. Sampai disini, akan tampil jendela login keakun github, silahkan masukan username dan password anda.<br>
 ![git push](https://user-images.githubusercontent.com/62318532/78466235-0f2a0d00-7729-11ea-9150-f4bb6c2c48cd.PNG)<br>
 ![login](https://user-images.githubusercontent.com/62318532/78466226-f15ca800-7728-11ea-8df5-96fc02f1d238.PNG)<br><br>
 
-g. Sesaat kemudian, proses upload pun berlangsung.<br>
-h. Hasilnya pun bisa dilihat di **repository pada web github**.<br>
+*  Sesaat kemudian, proses upload pun berlangsung.<br>
+*  Hasilnya pun bisa dilihat di **repository pada web github**.<br>
 ![repositorygithub](https://user-images.githubusercontent.com/62318532/78466233-089b9580-7729-11ea-8e54-b21d4168f6a4.PNG)
